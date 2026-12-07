@@ -2,7 +2,7 @@ export type Game = { id: string; name: string; creator: string; category: string
 export type Friend = { id: string; name: string; online: boolean; status: string; request?: boolean }
 export type Transaction = { id: string; description: string; amount: number; date: string }
 export type Avatar = { skin: string; shirt: string; pants: string; hair: string; face: string; accessory: string }
-export type Profile = { id: string; username: string; displayName: string; description: string; joined: string; balance: number; followers: number; following: number; friends: Friend[]; avatar: Avatar; outfits: Avatar[]; favorites: string[]; recent: string[]; transactions: Transaction[]; messages: Record<string, string[]>; notifications: string[]; banner: string; privacy: string; notificationsEnabled: boolean; appearance: string; language: string }
+export type Profile = { id: string; username: string; displayName: string; description: string; joined: string; balance: number; followers: number; following: number; friends: Friend[]; avatar: Avatar; outfits: Avatar[]; favorites: string[]; recent: string[]; transactions: Transaction[]; inventory?: string[]; messages: Record<string, string[]>; notifications: string[]; banner: string; privacy: string; notificationsEnabled: boolean; appearance: string; language: string }
 
 export const games: Game[] = [
   { id: 'island', name: 'Island Life', creator: 'Sunbeam Studio', category: 'Adventure', rating: 96, players: '24.8K', image: '/experience-island.png', description: 'Find your own little corner of paradise. Explore islands, meet new friends, and make every day an adventure.' },
