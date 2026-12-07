@@ -1,0 +1,16 @@
+.robux-icon { display:inline-block; flex:none; width:16px; height:16px; background-image:url('https://images.rbxcdn.com/4521c2f80ff092cfe1d678e68b1deaca-economy_small_light.svg'); background-position:0 -20px; }
+.catalog-mode { display:flex; gap:20px; border-bottom:1px solid var(--line); margin:20px 0; overflow-x:auto; }
+.catalog-mode button { min-height:44px; border:0; border-bottom:2px solid transparent; padding:0 4px; background:transparent; color:var(--muted); font-weight:600; white-space:nowrap; }
+.catalog-mode button[aria-selected="true"] { border-color:var(--ink); color:var(--ink); }
+.catalog-note { color:var(--muted); font-size:13px; max-width:720px; margin:0 0 16px; }
+.live-search { display:flex; align-items:center; gap:8px; max-width:520px; padding:0 10px; border:1px solid var(--line); border-radius:7px; background:#e9ebee; }
+.live-search input { flex:1; min-width:0; min-height:44px; border:0; outline:0; background:transparent; font-size:16px; color:var(--ink); }
+.live-search button { min-height:44px; border:0; background:transparent; font-weight:700; color:var(--ink); }
+.live-grid { margin-top:22px; }
+.live-item { color:var(--ink); text-decoration:none; min-width:0; }
+.live-item strong { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.live-item:hover strong { text-decoration:underline; }
+.live-item-image { display:flex; align-items:center; justify-content:center; aspect-ratio:1; width:100%; overflow:hidden; border-radius:8px; background:#e7e8eb; color:var(--muted); }
+.live-item-image img { width:100%; height:100%; object-fit:contain; }
+.catalog-error { display:flex; flex-wrap:wrap; gap:12px; align-items:center; padding:20px 0; }
+.sim-item-image { width:100%; height:100%; object-fit:contain; }
