@@ -5,7 +5,9 @@ import { ArrowLeft, ArrowRight, Check, ChevronRight, Heart, MessageCircle, Penci
 import { games, type Avatar, type Friend, type Game, type Profile } from '@/lib/simulator'
 
 export type Props = { profile: Profile; update: (changes: Partial<Profile> | ((p: Profile) => Profile)) => void; go: (name: string) => void; openGame: (game: Game) => void }
-export { ProfileView, AvatarView, WalletView, FriendsView, MessagesView, SettingsView, ProfilesView } from './simulator-tools'
+export { ProfileView, WalletView, FriendsView, MessagesView, ProfilesView } from './simulator-tools'
+export { AvatarView } from './simulator-avatar'
+export { SettingsView } from './simulator-settings'
 export function AvatarPortrait({ avatar, small = false }: { avatar: Avatar; small?: boolean }) { return <span className={`avatar-portrait ${small ? 'small' : ''}`} aria-hidden="true"><span className="avatar-hair" style={{ background: avatar.hair === 'Blonde' ? '#d6aa63' : avatar.hair === 'Black' ? '#292b31' : '#744f38' }}/><span className="avatar-head" style={{ background: avatar.skin }}><span className="avatar-eyes">••</span><span className="avatar-mouth">{avatar.face === 'Happy' ? 'ᴗ' : avatar.face === 'Cool' ? '─' : '⌣'}</span></span><span className="avatar-body" style={{ background: avatar.shirt }}/></span> }
 function SectionHead({ title, subtitle, action, onClick }: { title: string; subtitle?: string; action?: string; onClick?: () => void }) { return <div className="section-head"><div><h2>{title}</h2>{subtitle && <p>{subtitle}</p>}</div>{action && <button className="text-action" onClick={onClick}>{action}<ChevronRight size={17}/></button>}</div> }
 function GameCard({ game, openGame }: { game: Game; openGame: (g: Game) => void }) { return <button className="game-card" onClick={() => openGame(game)}><div className="game-image"><img src={game.image} alt=""/><span className="game-category">{game.category}</span></div><strong>{game.name}</strong><span className="game-creator">By {game.creator}</span><span className="game-meta"><ThumbsUp size={14}/>{game.rating}% <span className="meta-dot">·</span><Users size={14}/>{game.players} playing</span></button> }
